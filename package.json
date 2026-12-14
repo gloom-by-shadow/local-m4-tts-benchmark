@@ -1,0 +1,12 @@
+{
+  "name": "local-m4-tts-benchmark",
+  "version": "1.0.0",
+  "description": "Reproducible local Kokoro-82M ONNX TTS benchmark on Apple M4 (16GB RAM, $0 API cost)",
+  "type": "module",
+  "scripts": {
+    "bench": "node bench_tts.mjs"
+  },
+  "dependencies": {
+    "kokoro-js": "^1.2.1"
+  }
+}
